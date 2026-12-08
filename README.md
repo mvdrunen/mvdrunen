@@ -11,7 +11,7 @@ Welkom op mijn GitHub-profiel. Hier bouw ik aan **[Cadanz Studio](https://cadanz
 ## De 5 werelden van Cadanz Studio & Korudorn
 
 1. **Jiu Jitsu & Kyusho (Budo)** — 4e Dan Jiu Jitsu (JBN JJLA/JJLB, lesgevend bij Judo Klub Tilburg in MFA De Symfonie) en 5e Dan Kyusho / Dim Mak & QiGong → [cadanzstudio.nl/jiujitsu/](https://cadanzstudio.nl/jiujitsu/)
-2. **Muziek & Gitaar** — Akoestische & elektrische gitaar, piano/keyboard en interactieve Web Audio-cadans → [cadanzstudio.nl/muziek/](https://cadanzstudio.nl/muziek/)
+2. **Muziek & Gitaar** — Akoestische & elektrische gitaar, basgitaar, piano/keyboard en interactieve Web Audio-cadans → [cadanzstudio.nl/muziek/](https://cadanzstudio.nl/muziek/)
 3. **Cosplay & Modelfotografie** — Steampunk, Peaky Blinders, Film Noir, Assassin's Creed & The Crow bij o.a. Elfia, BendeFestijn, El Mundo Fantasia, Runeheim en DragonStudio Tilburg → [cadanzstudio.nl/cosplay/](https://cadanzstudio.nl/cosplay/)
 4. **Tatoeages** — 35 jaar aan persoonlijk tattoo-artwork (Yin Yang met ECG-hartslag, sakura, kanji 挑, Maori Koru-spiraal en Keltische Triquetra Trash Polka) → [cadanzstudio.nl/tattoos/](https://cadanzstudio.nl/tattoos/)
 5. **Webdevelopment & AI-Creatie (`@korudorn`)** — Zero-framework webarchitectuur, SEO/GEO-onderzoek, geautomatiseerde workflows en projectgestuurd onderwijs (VO–MBO) → [korudorn.cadanzstudio.nl/#webdev](https://korudorn.cadanzstudio.nl/#webdev)
@@ -32,16 +32,17 @@ Welkom op mijn GitHub-profiel. Hier bouw ik aan **[Cadanz Studio](https://cadanz
 
 ## Uitgelichte Casestudy's (december 2026)
 
-Alle 13 praktijkcases zijn te vinden op **[cadanzstudio.nl/casestudy/](https://cadanzstudio.nl/casestudy/)** (ook via [RSS-feed](https://cadanzstudio.nl/casestudy/feed.xml)):
+Alle 17 praktijkcases zijn te vinden op **[cadanzstudio.nl/casestudy/](https://cadanzstudio.nl/casestudy/)** (ook via [RSS-feed](https://cadanzstudio.nl/casestudy/feed.xml)):
 
+- **2026-12-08 — Casestudy 17:** [Privacy & AVG in de Praktijk — Datalekpreventie, Security-by-Design & AI-Guardrails](https://cadanzstudio.nl/casestudy/privacy-en-avg/)
+- **2026-12-06 — Casestudy 16:** [AI als Co-Creator — Verantwoord AI-gebruik in Creatie & Onderwijs](https://cadanzstudio.nl/casestudy/ai-als-co-creator/)
+- **2026-12-06 — Casestudy 15:** [Aansluiting op het Kwalificatiedossier Software Developer (MBO-4)](https://cadanzstudio.nl/casestudy/kd-software-developer-aansluiting/)
+- **2026-12-06 — Casestudy 14:** [Toepassen van Herbruikbare AI-Skills — Vaste Studio-Workflow](https://cadanzstudio.nl/casestudy/herbruikbare-ai-skills/)
 - **2026-12-05 — Casestudy 13:** [Vier Verhaallijnen in Elkaar Over Laten Lopen — Korudorn Chronicles (I, II, III & IV)](https://cadanzstudio.nl/casestudy/drie-verhaallijnen-kronieken/)
-- **2026-12-04 — Casestudy 12:** [Van digitale geletterdheid naar vakmanschap — Doorlopende leerlijn VO-MBO](https://cadanzstudio.nl/casestudy/doorlopende-leerlijn-vo-mbo/)
 - **2026-12-04 — Casestudy 11:** [De docent als maker en verbinder — Projectgestuurd onderwijs & AI](https://cadanzstudio.nl/casestudy/docent-als-maker-en-verbinder/)
-- **2026-12-04 — Casestudy 10:** [E-E-A-T & Optimalisatie — Docentenrol en losse expertpagina's](https://cadanzstudio.nl/casestudy/eeat-en-optimalisatie/)
 - **2026-12-03 — Casestudy 08:** [X (`@korudorn`) als Realtime GEO-Signaal & Privacy-First Integratie](https://cadanzstudio.nl/casestudy/x-korudorn-geo-integratie/)
 - **2026-12-02 — Casestudy 07:** [Zero-Framework Webdevelopment (HTML5, CSS3 & Vanilla JS)](https://cadanzstudio.nl/casestudy/zero-framework-webdevelopment/)
 - **2026-12-02 — Casestudy 04:** [Het veranderende beroep van webdeveloper door AI](https://cadanzstudio.nl/casestudy/webdeveloper-en-ai/)
-- **2026-12-02 — Casestudy 02:** [Korudorn als GEO-Experiment](https://cadanzstudio.nl/casestudy/korudorn-geo-experiment/)
 
 ---
 
