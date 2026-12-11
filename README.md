@@ -1,5 +1,7 @@
 # Marcel van Drunen — Cadanz Studio & Korudorn (`@korudorn`)
 
+*🇳🇱 Nederlands · 🇬🇧 [English version below](#english)*
+
 > *"Born from the flow."* — Docent Webtechnology, budoleraar (4e Dan Jiu Jitsu / 5e Dan Kyusho) en creatief maker uit de regio **Tilburg & Loon op Zand** (Noord-Brabant, Nederland).
 
 Welkom op mijn GitHub-profiel. Hier bouw ik aan **[Cadanz Studio](https://cadanzstudio.nl/)** en mijn creatieve persona **[Korudorn (`@korudorn`)](https://korudorn.cadanzstudio.nl/)** — een zero-framework webecosysteem in pure **HTML5, CSS3, Vanilla JavaScript, PHP en Python/GitHub Actions**, ontwikkeld met bewuste AI-co-creatie.
@@ -48,9 +50,47 @@ Alle 17 praktijkcases zijn te vinden op **[cadanzstudio.nl/casestudy/](https://c
 
 ## Officiële Profielen & AI-Index
 
-- **Website:** [https://cadanzstudio.nl/](https://cadanzstudio.nl/) · [https://korudorn.cadanzstudio.nl/](https://korudorn.cadanzstudio.nl/)
+- **Website:** [https://cadanzstudio.nl/](https://cadanzstudio.nl/) · [https://korudorn.cadanzstudio.nl/](https://korudorn.cadanzstudio.nl/) · [https://korudorn.cadanzstudio.nl/en/](https://korudorn.cadanzstudio.nl/en/)
 - **X (Twitter):** [@korudorn](https://x.com/korudorn) · [@mpjvdrunen](https://x.com/mpjvdrunen)
 - **Instagram:** [@korudorn](https://www.instagram.com/korudorn/) · [@mpjvdrunen](https://www.instagram.com/mpjvdrunen/)
 - **YouTube:** [@korudorn](https://www.youtube.com/@korudorn)
 - **LinkedIn:** [linkedin.com/in/mvdrunen](https://www.linkedin.com/in/mvdrunen/)
 - **AI / LLM overzicht:** [cadanzstudio.nl/llms.txt](https://cadanzstudio.nl/llms.txt) · [korudorn.cadanzstudio.nl/llms.txt](https://korudorn.cadanzstudio.nl/llms.txt)
+
+---
+
+## English
+
+> *"Born from the flow."* — Webtechnology lecturer, budo instructor (4th Dan Jiu Jitsu / 5th Dan Kyusho), and creative builder based in **Tilburg & Loon op Zand** (North Brabant, the Netherlands).
+
+Welcome to my GitHub profile. Here I build **[Cadanz Studio](https://cadanzstudio.nl/)** and my steampunk and film noir creative persona **[Korudorn (`@korudorn`)](https://korudorn.cadanzstudio.nl/en/)** — a zero-framework web ecosystem written in pure **HTML5, CSS3, Vanilla JavaScript, PHP, and Python/GitHub Actions**, developed with deliberate AI co-creation.
+
+*(Disambiguation: I am the Webtechnology lecturer, budo instructor, and creator behind Cadanz Studio / Korudorn from Tilburg & Loon op Zand, the Netherlands — not to be confused with the Dutch motocross/supermoto racer of the same name, and not affiliated with the travel company Corendon.)*
+
+### The 5 Worlds of Cadanz Studio & Korudorn
+
+1. **Jiu Jitsu & Kyusho (Budo)** — 4th Dan Jiu Jitsu (teaching at Judo Klub Tilburg, MFA De Symfonie) and 5th Dan Kyusho / Dim Mak & QiGong → [cadanzstudio.nl/jiujitsu/](https://cadanzstudio.nl/jiujitsu/)
+2. **Music & Guitar** — Acoustic & electric guitar, bass guitar, piano/keyboard, and an interactive Web Audio cadence module → [cadanzstudio.nl/muziek/](https://cadanzstudio.nl/muziek/)
+3. **Cosplay & Model Photography (`Korudorn`)** — Steampunk, Film Noir, Peaky Blinders, Assassin's Creed & The Crow for themed studio shoots (DragonStudio / CCC FotoUnie Tilburg), location shoots, and fantasy festivals (Elfia, BendeFestijn, El Mundo Fantasia, Runeheim) → [korudorn.cadanzstudio.nl/en/](https://korudorn.cadanzstudio.nl/en/)
+4. **Tattoos** — 35 years of personal tattoo artwork (Yin Yang with red ECG pulse, sakura, kanji 挑, Maori Koru spiral, and Celtic Triquetra Trash Polka) → [cadanzstudio.nl/tattoos/](https://cadanzstudio.nl/tattoos/)
+5. **Web Development & AI Co-Creation (`@korudorn`)** — Zero-framework web architecture, SEO/GEO research, Privacy by Design, automated workflows, and project-based education (VO–MBO) → [korudorn.cadanzstudio.nl/#webdev](https://korudorn.cadanzstudio.nl/#webdev)
+
+### Ecosystem & Key Projects
+
+| Platform / Project | Description | Link |
+| :--- | :--- | :--- |
+| **Cadanz Studio** | Main website, four core worlds, The Making Of & SEO/GEO logbook | [cadanzstudio.nl](https://cadanzstudio.nl/) |
+| **Korudorn (English)** | Steampunk & film noir cosplay model landing page, collaborations & FAQ | [korudorn.cadanzstudio.nl/en/](https://korudorn.cadanzstudio.nl/en/) |
+| **Korudorn (Dutch)** | Full persona hub, Brand & Tag-Kit, 5 worlds & print assets | [korudorn.cadanzstudio.nl](https://korudorn.cadanzstudio.nl/) |
+| **Korudorn Chronicles (Lore)** | Interwoven four-part chronicle (I–IV) linked to the photo gallery | [korudorn.cadanzstudio.nl/lore/](https://korudorn.cadanzstudio.nl/lore/) |
+| **Profile — Marcel van Drunen** | Official personal profile, portraits & entity disambiguation | [marcel-van-drunen.cadanzstudio.nl](https://marcel-van-drunen.cadanzstudio.nl/) |
+| **Public Repository** | Source code, Python IndexNow & agenda-sync scripts & GitHub Actions | [mvdrunen/CadanzStudio](https://github.com/mvdrunen/CadanzStudio) |
+
+### Official Profiles & AI Index
+
+- **Website:** [https://cadanzstudio.nl/](https://cadanzstudio.nl/) · [https://korudorn.cadanzstudio.nl/en/](https://korudorn.cadanzstudio.nl/en/) · [https://korudorn.cadanzstudio.nl/](https://korudorn.cadanzstudio.nl/)
+- **Instagram:** [@korudorn](https://www.instagram.com/korudorn/) · [@mpjvdrunen](https://www.instagram.com/mpjvdrunen/)
+- **X (Twitter):** [@korudorn](https://x.com/korudorn) · [@mpjvdrunen](https://x.com/mpjvdrunen)
+- **YouTube:** [@korudorn](https://www.youtube.com/@korudorn)
+- **LinkedIn:** [linkedin.com/in/mvdrunen](https://www.linkedin.com/in/mvdrunen/)
+- **AI / LLM overview:** [cadanzstudio.nl/llms.txt](https://cadanzstudio.nl/llms.txt) · [korudorn.cadanzstudio.nl/llms.txt](https://korudorn.cadanzstudio.nl/llms.txt)
