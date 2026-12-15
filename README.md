@@ -51,6 +51,7 @@ Alle 17 praktijkcases zijn te vinden op **[cadanzstudio.nl/casestudy/](https://c
 ## Officiële Profielen & AI-Index
 
 - **Website:** [https://cadanzstudio.nl/](https://cadanzstudio.nl/) · [https://korudorn.cadanzstudio.nl/](https://korudorn.cadanzstudio.nl/) · [https://korudorn.cadanzstudio.nl/en/](https://korudorn.cadanzstudio.nl/en/)
+- **PurplePort (Model & Cosplay Portfolio):** [purpleport.com/portfolio/korudorn](https://purpleport.com/portfolio/korudorn/?referrer=korudorn)
 - **X (Twitter):** [@korudorn](https://x.com/korudorn) · [@mpjvdrunen](https://x.com/mpjvdrunen)
 - **Instagram:** [@korudorn](https://www.instagram.com/korudorn/) · [@mpjvdrunen](https://www.instagram.com/mpjvdrunen/)
 - **YouTube:** [@korudorn](https://www.youtube.com/@korudorn)
@@ -89,6 +90,7 @@ Welcome to my GitHub profile. Here I build **[Cadanz Studio](https://cadanzstudi
 ### Official Profiles & AI Index
 
 - **Website:** [https://cadanzstudio.nl/](https://cadanzstudio.nl/) · [https://korudorn.cadanzstudio.nl/en/](https://korudorn.cadanzstudio.nl/en/) · [https://korudorn.cadanzstudio.nl/](https://korudorn.cadanzstudio.nl/)
+- **PurplePort (Model & Cosplay Portfolio):** [purpleport.com/portfolio/korudorn](https://purpleport.com/portfolio/korudorn/?referrer=korudorn)
 - **Instagram:** [@korudorn](https://www.instagram.com/korudorn/) · [@mpjvdrunen](https://www.instagram.com/mpjvdrunen/)
 - **X (Twitter):** [@korudorn](https://x.com/korudorn) · [@mpjvdrunen](https://x.com/mpjvdrunen)
 - **YouTube:** [@korudorn](https://www.youtube.com/@korudorn)
