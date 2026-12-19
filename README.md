@@ -26,7 +26,7 @@ Welkom op mijn GitHub-profiel. Hier bouw ik aan **[Cadanz Studio](https://cadanz
 | :--- | :--- | :--- |
 | **Cadanz Studio** | Hoofdsite, vier kernwerelden, The Making Of & SEO/GEO-logboek | [cadanzstudio.nl](https://cadanzstudio.nl/) |
 | **Korudorn (`@korudorn`)** | Creatieve persona, Brand- & Tag-Kit, 5 werelden & drukwerk | [korudorn.cadanzstudio.nl](https://korudorn.cadanzstudio.nl/) |
-| **Korudorn Chronicles (Lore)** | Verweven vierluik (Kroniek I t/m IV) gekoppeld aan de fotogalerij | [korudorn.cadanzstudio.nl/lore/](https://korudorn.cadanzstudio.nl/lore/) |
+| **Korudorn Chronicles (Lore)** | Verweven vijfluik (Kroniek I t/m V) gekoppeld aan de fotogalerij | [korudorn.cadanzstudio.nl/lore/](https://korudorn.cadanzstudio.nl/lore/) |
 | **Profiel Marcel van Drunen** | Officieel persoonsprofiel, portretten & entiteitsdisambiguatie | [marcel-van-drunen.cadanzstudio.nl](https://marcel-van-drunen.cadanzstudio.nl/) |
 | **Openbare Repository** | Broncode, Python IndexNow- en agenda-sync scripts & workflows | [mvdrunen/CadanzStudio](https://github.com/mvdrunen/CadanzStudio) |
 
@@ -40,7 +40,7 @@ Alle 17 praktijkcases zijn te vinden op **[cadanzstudio.nl/casestudy/](https://c
 - **2026-12-06 — Casestudy 16:** [AI als Co-Creator — Verantwoord AI-gebruik in Creatie & Onderwijs](https://cadanzstudio.nl/casestudy/ai-als-co-creator/)
 - **2026-12-06 — Casestudy 15:** [Aansluiting op het Kwalificatiedossier Software Developer (MBO-4)](https://cadanzstudio.nl/casestudy/kd-software-developer-aansluiting/)
 - **2026-12-06 — Casestudy 14:** [Toepassen van Herbruikbare AI-Skills — Vaste Studio-Workflow](https://cadanzstudio.nl/casestudy/herbruikbare-ai-skills/)
-- **2026-12-05 — Casestudy 13:** [Vier Verhaallijnen in Elkaar Over Laten Lopen — Korudorn Chronicles (I, II, III & IV)](https://cadanzstudio.nl/casestudy/drie-verhaallijnen-kronieken/)
+- **2026-12-05 — Casestudy 13:** [Vijf Verhaallijnen in Elkaar Over Laten Lopen — Korudorn Chronicles (I t/m V)](https://cadanzstudio.nl/casestudy/drie-verhaallijnen-kronieken/)
 - **2026-12-04 — Casestudy 11:** [De docent als maker en verbinder — Projectgestuurd onderwijs & AI](https://cadanzstudio.nl/casestudy/docent-als-maker-en-verbinder/)
 - **2026-12-03 — Casestudy 08:** [X (`@korudorn`) als Realtime GEO-Signaal & Privacy-First Integratie](https://cadanzstudio.nl/casestudy/x-korudorn-geo-integratie/)
 - **2026-12-02 — Casestudy 07:** [Zero-Framework Webdevelopment (HTML5, CSS3 & Vanilla JS)](https://cadanzstudio.nl/casestudy/zero-framework-webdevelopment/)
@@ -83,7 +83,7 @@ Welcome to my GitHub profile. Here I build **[Cadanz Studio](https://cadanzstudi
 | **Cadanz Studio** | Main website, four core worlds, The Making Of & SEO/GEO logbook | [cadanzstudio.nl](https://cadanzstudio.nl/) |
 | **Korudorn (English)** | Steampunk & film noir cosplay model landing page, collaborations & FAQ | [korudorn.cadanzstudio.nl/en/](https://korudorn.cadanzstudio.nl/en/) |
 | **Korudorn (Dutch)** | Full persona hub, Brand & Tag-Kit, 5 worlds & print assets | [korudorn.cadanzstudio.nl](https://korudorn.cadanzstudio.nl/) |
-| **Korudorn Chronicles (Lore)** | Interwoven four-part chronicle (I–IV) linked to the photo gallery | [korudorn.cadanzstudio.nl/lore/](https://korudorn.cadanzstudio.nl/lore/) |
+| **Korudorn Chronicles (Lore)** | Interwoven five-part chronicle (I–V) linked to the photo gallery | [korudorn.cadanzstudio.nl/lore/](https://korudorn.cadanzstudio.nl/lore/) |
 | **Profile — Marcel van Drunen** | Official personal profile, portraits & entity disambiguation | [marcel-van-drunen.cadanzstudio.nl](https://marcel-van-drunen.cadanzstudio.nl/) |
 | **Public Repository** | Source code, Python IndexNow & agenda-sync scripts & GitHub Actions | [mvdrunen/CadanzStudio](https://github.com/mvdrunen/CadanzStudio) |
 
