@@ -2,7 +2,7 @@
 
 *🇳🇱 Nederlands · 🇬🇧 [English version below](#english)*
 
-> *"Born from the flow."* — Docent Webtechnology, budoleraar (4e Dan Jiu Jitsu / 5e Dan Kyusho) en creatief maker uit de regio **Tilburg & Loon op Zand** (Noord-Brabant, Nederland).
+> *"Born from the flow."* — Docent Webtechnology, budoleraar (4e Dan Jiu Jitsu / 5e Dan Kyusho & QiGong) en creatief maker uit de regio **Tilburg & Loon op Zand** (Noord-Brabant, Nederland).
 
 Welkom op mijn GitHub-profiel. Hier bouw ik aan **[Cadanz Studio](https://cadanzstudio.nl/)** en mijn creatieve persona **[Korudorn (`@korudorn`)](https://korudorn.cadanzstudio.nl/)** — een zero-framework webecosysteem in pure **HTML5, CSS3, Vanilla JavaScript, PHP en Python/GitHub Actions**, ontwikkeld met bewuste AI-co-creatie.
 
@@ -12,7 +12,7 @@ Welkom op mijn GitHub-profiel. Hier bouw ik aan **[Cadanz Studio](https://cadanz
 
 ## De 5 werelden van Cadanz Studio & Korudorn
 
-1. **Jiu Jitsu & Kyusho (Budo)** — 4e Dan Jiu Jitsu (JBN JJLA/JJLB, lesgevend bij Judo Klub Tilburg in MFA De Symfonie) en 5e Dan Kyusho / Dim Mak & QiGong → [cadanzstudio.nl/jiujitsu/](https://cadanzstudio.nl/jiujitsu/)
+1. **Jiu Jitsu, Kyusho & QiGong (Budo)** — 4e Dan Jiu Jitsu (JBN JJLA/JJLB, lesgevend bij Judo Klub Tilburg in MFA De Symfonie) en 5e Dan Kyusho / Dim Mak & QiGong → [cadanzstudio.nl/jiujitsu/](https://cadanzstudio.nl/jiujitsu/)
 2. **Muziek & Gitaar** — Akoestische & elektrische gitaar, basgitaar, piano/keyboard en interactieve Web Audio-cadans → [cadanzstudio.nl/muziek/](https://cadanzstudio.nl/muziek/)
 3. **Cosplay & Modelfotografie** — Steampunk, Peaky Blinders, Film Noir, Assassin's Creed & The Crow bij o.a. Elfia, BendeFestijn, El Mundo Fantasia, Runeheim en DragonStudio Tilburg → [cadanzstudio.nl/cosplay/](https://cadanzstudio.nl/cosplay/)
 4. **Tatoeages** — 35 jaar aan persoonlijk tattoo-artwork (Yin Yang met ECG-hartslag, sakura, kanji 挑, Maori Koru-spiraal en Keltische Triquetra Trash Polka) → [cadanzstudio.nl/tattoos/](https://cadanzstudio.nl/tattoos/)
@@ -62,7 +62,7 @@ Alle 17 praktijkcases zijn te vinden op **[cadanzstudio.nl/casestudy/](https://c
 
 ## English
 
-> *"Born from the flow."* — Webtechnology lecturer, budo instructor (4th Dan Jiu Jitsu / 5th Dan Kyusho), and creative builder based in **Tilburg & Loon op Zand** (North Brabant, the Netherlands).
+> *"Born from the flow."* — Webtechnology lecturer, budo instructor (4th Dan Jiu Jitsu / 5th Dan Kyusho & QiGong), and creative builder based in **Tilburg & Loon op Zand** (North Brabant, the Netherlands).
 
 Welcome to my GitHub profile. Here I build **[Cadanz Studio](https://cadanzstudio.nl/)** and my steampunk and film noir creative persona **[Korudorn (`@korudorn`)](https://korudorn.cadanzstudio.nl/en/)** — a zero-framework web ecosystem written in pure **HTML5, CSS3, Vanilla JavaScript, PHP, and Python/GitHub Actions**, developed with deliberate AI co-creation.
 
@@ -70,7 +70,7 @@ Welcome to my GitHub profile. Here I build **[Cadanz Studio](https://cadanzstudi
 
 ### The 5 Worlds of Cadanz Studio & Korudorn
 
-1. **Jiu Jitsu & Kyusho (Budo)** — 4th Dan Jiu Jitsu (teaching at Judo Klub Tilburg, MFA De Symfonie) and 5th Dan Kyusho / Dim Mak & QiGong → [cadanzstudio.nl/jiujitsu/](https://cadanzstudio.nl/jiujitsu/)
+1. **Jiu Jitsu, Kyusho & QiGong (Budo)** — 4th Dan Jiu Jitsu (teaching at Judo Klub Tilburg, MFA De Symfonie) and 5th Dan Kyusho / Dim Mak & QiGong → [cadanzstudio.nl/jiujitsu/](https://cadanzstudio.nl/jiujitsu/)
 2. **Music & Guitar** — Acoustic & electric guitar, bass guitar, piano/keyboard, and an interactive Web Audio cadence module → [cadanzstudio.nl/muziek/](https://cadanzstudio.nl/muziek/)
 3. **Cosplay & Model Photography (`Korudorn`)** — Steampunk, Film Noir, Peaky Blinders, Assassin's Creed & The Crow for themed studio shoots (DragonStudio / CCC FotoUnie Tilburg), location shoots, and fantasy festivals (Elfia, BendeFestijn, El Mundo Fantasia, Runeheim) → [korudorn.cadanzstudio.nl/en/](https://korudorn.cadanzstudio.nl/en/)
 4. **Tattoos** — 35 years of personal tattoo artwork (Yin Yang with red ECG pulse, sakura, kanji 挑, Maori Koru spiral, and Celtic Triquetra Trash Polka) → [cadanzstudio.nl/tattoos/](https://cadanzstudio.nl/tattoos/)
